@@ -1,0 +1,72 @@
+# Distributions
+.build/
+bin/
+dist/
+pkg/
+dist-ssr/
+## Archives
+*.zip
+*.pem
+## Extension formats
+*.crx
+*.xpi
+# Dev artifacts
+examples/
+.examples/
+.DS_Store/
+*.local
+*.bak
+*.log
+*.tmp
+*.tmp.*
+.tree.txt
+## Databases
+*.db
+*.sqlite
+## IDE
+.idea/
+# .vscode/*
+# !.vscode/extensions.json
+.DS_Store/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+## Linting
+.eslintcache
+## Tools
+.vite-ssg-dist
+.vite-ssg-temp
+## Dependencies
+node_modules/
+### Package managers
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+*.hid
+*.hid.*
+*.bin
+.arch
+*.arch
+*.auth
+.auth.env
+*.auth.txt
+*.key
+*.key.txt
+*.secret
+*.secret.txt
+*.bak.*
+# Dependencies
+# Build & Dev artifacts
+public/_locales/
+public/manifest.json
+# Non-textual files
+.export/
+# Logs
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
